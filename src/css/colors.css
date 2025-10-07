@@ -1,0 +1,61 @@
+/* Este arquivo contém as variáveis de cores (CSS custom properties)
+  para um projeto web baseado no jogo Valorant.
+
+  Como usar:
+  1. Importe ou vincule este arquivo CSS ao seu projeto.
+  2. Use as variáveis no seu CSS principal. Exemplo:
+     .card {
+       background-color: var(--valorant-dark-bg);
+       border: 1px solid var(--valorant-red);
+     }
+*/
+
+:root {
+    /* -- Cores da Marca Valorant -- */
+    /* Cores principais que definem a identidade visual do jogo. */
+    --valorant-red: #FD4556; /* Vermelho principal, usado em logos e destaques. */
+    --valorant-red-highlight: #FF4655; /* Um tom de vermelho um pouco mais vibrante para interações. */
+    --valorant-dark-bg: #0F1923; /* Fundo principal escuro, quase preto, usado em todo o jogo. */
+    --valorant-text-light: #ECE8E1; /* Cor de texto principal, um branco "sujo" para melhor legibilidade. */
+    --valorant-text-dark: #383E56; /* Cor de texto para fundos claros. */
+
+    /* -- Cores por Função (Role) dos Personagens -- */
+    /* Cada função tem uma cor associada para fácil identificação. */
+    --role-duelist: #D64444; /* Duelistas - Vermelho/Laranja para agressividade. */
+    --role-initiator: #6492D4; /* Iniciadores - Azul para tática e reconhecimento. */
+    --role-controller: #8A65A4; /* Controladores - Roxo para controle de área e estratégia. */
+    --role-sentinel: #59A369; /* Sentinelas - Verde para defesa e suporte. */
+
+    /* -- Cores para Habilidades -- */
+    /* Cores genéricas para tipos de habilidade, úteis para ícones ou fundos. */
+    --ability-signature: #FFD700; /* Dourado para a habilidade principal. */
+    --ability-ultimate: #FF4655; /* Vermelho vibrante para a ultimate. */
+    --ability-basic: #BFC0C0; /* Cinza claro para habilidades comuns. */
+
+    /* -- Cores Específicas dos Personagens (Agentes) -- */
+    /* Cada agente possui uma cor de destaque única. */
+    --agent-astra: #8A2BE2; /* Roxo/Azul Violeta */
+    --agent-breach: #FFA500; /* Laranja */
+    --agent-brimstone: #FF4500; /* Laranja avermelhado */
+    --agent-chamber: #FFD700; /* Dourado */
+    --agent-clove: #DB7093; /* Rosa/Violeta pálido */
+    --agent-cypher: #B8860B; /* Ouro escuro */
+    --agent-deadlock: #66CDAA; /* Água-marinha médio */
+    --agent-fade: #2F4F4F; /* Cinza ardósia escuro */
+    --agent-gekko: #32CD32; /* Verde limão */
+    --agent-harbor: #40E0D0; /* Turquesa */
+    --agent-iso: #9932CC; /* Orquídea escura */
+    --agent-jett: #87CEEB; /* Azul céu */
+    --agent-kayo: #C0C0C0; /* Prata */
+    --agent-killjoy: #FFEB3B; /* Amarelo */
+    --agent-neon: #00FFFF; /* Ciano/Azul elétrico */
+    --agent-omen: #483D8B; /* Azul ardósia escuro */
+    --agent-phoenix: #FF8C00; /* Laranja escuro */
+    --agent-raze: #FFA500; /* Laranja (similar ao Breach) */
+    --agent-reyna: #800080; /* Roxo */
+    --agent-sage: #00FA9A; /* Verde primavera médio */
+    --agent-skye: #9ACD32; /* Verde amarelado */
+    --agent-sova: #00BFFF; /* Azul profundo */
+    --agent-viper: #00FF00; /* Verde limão (puro) */
+    --agent-yoru: #00008B; /* Azul escuro */
+}
