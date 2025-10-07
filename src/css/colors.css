@@ -58,4 +58,32 @@
     --agent-sova: #00BFFF; /* Azul profundo */
     --agent-viper: #00FF00; /* Verde limão (puro) */
     --agent-yoru: #00008B; /* Azul escuro */
+    /**
+ * @color   --veto-ciano-principal
+ * @hex     #00FFFF
+ * @desc    Ciano puro e vibrante. Esta é a cor de assinatura principal do Veto,
+ * perfeita para efeitos de energia, ícones de habilidades e
+ * qualquer elemento que precise de máximo destaque.
+ */
+    --agent-veto-cyan-main: #00FFFf;
+
+    /**
+     * @color   --veto-ciano-turquesa
+     * @hex     #00F5D4
+     * @desc    Uma variação com um toque mais esverdeado (turquesa). Ideal para
+     * detalhes secundários, como a iluminação em partes metálicas
+     * da sua roupa ou para criar gradientes sutis com a cor principal.
+     */
+    --agent-veto-turquoise: #00F5D4;
+
+    /**
+     * @color   --veto-ciano-alternativo
+     * @hex     #08E8DE
+     * @desc    Um tom de ciano brilhante, mas ligeiramente menos "elétrico" que o
+     * principal. Funciona bem para texturas, padrões de fundo ou
+     * elementos de interface que precisam ser claros, mas não tão focais.
+     */
+    --agent-veto-cyan-alt: #08E8DE;
+
 }
+/* Fim do arquivo colors.css (Até Aqui) */
