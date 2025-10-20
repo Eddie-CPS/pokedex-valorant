@@ -1,0 +1,165 @@
+body {
+    font-family: Arial, sans-serif;
+    margin-top: 0;
+    padding: 0;
+    background-color: var(--valorant-red-highlight);
+
+}
+
+.cabecalho {
+
+    display: grid;
+    color: var(--valorant-text-dark);
+    padding: 10px 20px;
+    text-align: -webkit-left;
+    font-size: 24px;
+    font-weight: bold;
+    position: sticky;
+}
+
+.subtitulo {
+
+    display: grid;
+    background-color: var(--valorant-red);
+    color: var(--valorant-text-light);
+    padding: 8px 20px;
+    text-align: absolute;
+    font-size: 25px;
+    font-weight: bold;}
+
+
+.menu {
+    background-color: var(--valorant-red-highlight);
+    padding: 10px 0;
+    text-align: center;
+    border-bottom: 1px solid var(--valorant-red);
+}
+
+.menu a {
+    color: var(--valorant-text-light);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: var(--valorant-red-highlight);
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.card{
+    /* The card outer background now becomes the dark site background (acts like a border) */
+    --agent-color: var(--agent-default, #111); /* previously used as outer color, kept for fallback */
+
+    background: var(--valorant-dark-bg);
+    color: var(--valorant-text-light);
+    padding: 10px;             /* thickness of the dark border */
+    border-radius: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+}
+
+/* Inner area that holds content (agent color as background now) */
+/* editar `src/css/styles.css` */
+.card .img-wrap{
+    position: relative; /* necessário para o overlay absoluto */
+    border-radius: 6px;
+    overflow: hidden;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* overlay com 0.3 de opacidade usando a variável de cor do agente */
+.card .img-wrap::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--agent-color, var(--valorant-dark-bg));
+    opacity: 30%;
+    pointer-events: none;
+    border-radius: inherit;
+    z-index: 0;
+}
+
+/* garante que a imagem fique acima do overlay */
+.card .img-wrap img{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    background: transparent;
+}
+
+/* Ensure images are fully visible, not cropped */
+.card .img-wrap img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* show whole image without cropping */
+    display: block;
+    background: transparent;
+
+}
+
+/* Fallback for browsers that don't support aspect-ratio */
+@supports not (aspect-ratio: 1 / 1) {
+    .card .img-wrap{
+        position: relative;
+        height: 0;
+        padding-top: 75%; /* 4/3 aspect ratio -> 3/4 of width = 75% */
+    }
+    .card .img-wrap img{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+}
+
+.card h2, .card p {
+    margin: 8px 0 0 0;
+    padding: 0;
+    color: var(--valorant-text-light);
+}
+
+@media (max-width: 900px) {
+    .container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+}
+
+.conteudo {
+    padding: 20px;
+    color: var(--valorant-text-light);
+}
+
+.botao {
+    background-color: var(--valorant-red);
+    color: var(--valorant-text-light);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}

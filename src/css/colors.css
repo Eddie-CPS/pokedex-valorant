@@ -13,7 +13,7 @@
 :root {
     /* -- Cores da Marca Valorant -- */
     /* Cores principais que definem a identidade visual do jogo. */
-    --valorant-red: #FD4556; /* Vermelho principal, usado em logos e destaques. */
+    --valorant-red: #FF4655; /* Vermelho principal, usado em logos e destaques. */; /* Vermelho principal, usado em logos e destaques. */
     --valorant-red-highlight: #FF4655; /* Um tom de vermelho um pouco mais vibrante para interações. */
     --valorant-dark-bg: #0F1923; /* Fundo principal escuro, quase preto, usado em todo o jogo. */
     --valorant-text-light: #ECE8E1; /* Cor de texto principal, um branco "sujo" para melhor legibilidade. */
@@ -85,5 +85,8 @@
      */
     --agent-veto-cyan-alt: #08E8DE;
 
+    --agent-vyse: #6153b7;
+    --agent-waylay: #3b3c4a;
+    --agent-tejo: #5D755C;
 }
 /* Fim do arquivo colors.css (Até Aqui) */
